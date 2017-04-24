@@ -1,4 +1,34 @@
 # **Native Interface FIFO Simulation**
 * Note that Vivado IDE version is 16.2 and Vivado IDE is run under Linux operation system (Centos 7.1).
-## Invoke FIFO IP Core
+## Customize FIFO IP Core
 1. Double click "IP Catalog" button on Vivado IDE and search FIFO, then double click "FIFO Generator" button.Figure 1 shows the FIFO Generator (13.1) GUI.
+![FIFO_Generator](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/FIFO_Generator.png)
+**_Figure 1_** FIFO Generator
+2. Configuration FIFO:
+  * **Basic:** Interface Type:Native; FIFO implementation:independent clocks block RAM.
+  * **Native Ports:** Read Mode: standard FIFO; Data Port Parameters: write width = 16, write depth = 512, read width = 8, Read depth = 1024;
+  * **Status Flags:** Optional Flags: almost full flag and almost empty flag; Handshaking options: Do not set;  
+  * **Data Counts:** Data Count Options: write Data Count width = 9 bits; Read Data Count width = 10;
+3. The FIFO IP core summary is shown in Figure 2 after customizing.
+![FIFO Summary](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/FIFO_Summary.png)
+_**Figure 2**_ FIFO Summary
+## Instantiation FIFO on top module
+1. In the Behavioral Simulatoin meun click IP source button then click fifo_generator_0.veo file, copy the contents to the top module .v file.
+<p>
+<code>
+    fifo_generator_0 your_instance_name (
+  .rst(rst),                      // input wire rst
+  .wr_clk(wr_clk),                // input wire wr_clk
+  .rd_clk(rd_clk),                // input wire rd_clk
+  .din(din),                      // input wire [15 : 0] din
+  .wr_en(wr_en),                  // input wire wr_en
+  .rd_en(rd_en),                  // input wire rd_en
+  .dout(dout),                    // output wire [7 : 0] dout
+  .full(full),                    // output wire full
+  .almost_full(almost_full),      // output wire almost_full
+  .empty(empty),                  // output wire empty
+  .almost_empty(almost_empty),    // output wire almost_empty
+  .rd_data_count(rd_data_count),  // output wire [9 : 0] rd_data_count
+  .wr_data_count(wr_data_count)  // output wire [8 : 0] wr_data_count
+);
+</code></p>
