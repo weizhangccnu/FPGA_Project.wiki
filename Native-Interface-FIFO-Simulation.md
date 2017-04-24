@@ -37,4 +37,4 @@ fifo_generator_0 your_instance_name (
 1. Testbench script link:[Testbench script](https://github.com/weizhangccnu/FPGA_Project/blob/master/Native_Interface_FIFO/Native_Interface_FIFO.srcs/sim_1/new/Native_Interface_FIFO_Simulation.v)
 2. Simulation results is shown in Figure 3.
 ![Simulation result](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/Simulation_results.png)
-_**Figure 3**_ Simulation result
+_**Figure 3**_ Simulation results
