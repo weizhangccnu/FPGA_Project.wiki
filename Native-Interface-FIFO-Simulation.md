@@ -14,9 +14,8 @@
 _**Figure 2**_ FIFO Summary
 ## Instantiation FIFO on top module
 1. In the Behavioral Simulatoin meun click IP source button then click fifo_generator_0.veo file, copy the contents to the top module .v file.
-<p>
-<code>
-    fifo_generator_0 your_instance_name (
+```
+fifo_generator_0 your_instance_name (
   .rst(rst),                      // input wire rst
   .wr_clk(wr_clk),                // input wire wr_clk
   .rd_clk(rd_clk),                // input wire rd_clk
@@ -29,6 +28,7 @@ _**Figure 2**_ FIFO Summary
   .empty(empty),                  // output wire empty
   .almost_empty(almost_empty),    // output wire almost_empty
   .rd_data_count(rd_data_count),  // output wire [9 : 0] rd_data_count
-  .wr_data_count(wr_data_count)  // output wire [8 : 0] wr_data_count
+  .wr_data_count(wr_data_count)   // output wire [8 : 0] wr_data_count
 );
-</code></p>
+```
+2. Top module 
