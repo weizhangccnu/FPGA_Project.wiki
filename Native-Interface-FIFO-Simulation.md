@@ -14,7 +14,7 @@
 _**Figure 2**_ FIFO Summary
 ## Instantiation FIFO on top module
 1. In the Behavioral Simulatoin meun click IP source button then click fifo_generator_0.veo file, copy the contents to the top module .v file.
-```
+```VHDL
 fifo_generator_0 your_instance_name (
   .rst(rst),                      // input wire rst
   .wr_clk(wr_clk),                // input wire wr_clk
@@ -31,4 +31,10 @@ fifo_generator_0 your_instance_name (
   .wr_data_count(wr_data_count)   // output wire [8 : 0] wr_data_count
 );
 ```
-2. Top module 
+2. Top module firmware link:[Top module firmware](https://github.com/weizhangccnu/FPGA_Project/blob/master/Native_Interface_FIFO/Native_Interface_FIFO.srcs/sources_1/new/Native_Interface_FIFO.v)
+
+## Testbench script
+1. Testbench script link:[Testbench script](https://github.com/weizhangccnu/FPGA_Project/blob/master/Native_Interface_FIFO/Native_Interface_FIFO.srcs/sim_1/new/Native_Interface_FIFO_Simulation.v)
+2. Simulation results is shown in Figure 3.
+![Simulation result](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/Simulation_results.png)
+_**Figure 3**_ Simulation result
