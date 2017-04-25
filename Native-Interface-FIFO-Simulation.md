@@ -38,3 +38,8 @@ fifo_generator_0 your_instance_name (
 2. Simulation results is shown in Figure 3.
 ![Simulation result](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/Simulation_results.png)
 _**Figure 3**_ Simulation results
+## What is the difference between standard read mode and First Word Fall Through read mode
+1. For a standard FIFO read operation, after read enable is asserted and if the FIFO is not empty, the next data stored in the FIFO is driven on the output bus (dout) and the valid flag (VALID) is asserted.
+2. The first-word fall-through (FWFT) feature provides the ability to look-ahead to the next word available from the FIFO without issuing a read operation.
+## Summary
+  - The first-word fall-through read mode is faster one clock period than standard read mode.
