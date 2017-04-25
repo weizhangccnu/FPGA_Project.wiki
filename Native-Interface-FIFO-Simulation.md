@@ -12,7 +12,7 @@
 3. The FIFO IP core summary is shown in Figure 2 after customizing.
 ![FIFO Summary](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/FIFO_Summary.png)
 _**Figure 2**_ FIFO Summary
-## Instantiation FIFO on top module
+## Instantiation FIFO IP core on top module
 1. In the Behavioral Simulatoin meun click IP source button then click fifo_generator_0.veo file, copy the contents to the top module .v file.
 ```VHDL
 fifo_generator_0 your_instance_name (
