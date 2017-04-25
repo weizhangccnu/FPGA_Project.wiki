@@ -42,4 +42,4 @@ _**Figure 3**_ Simulation results
 1. For a standard FIFO read operation, after read enable is asserted and if the FIFO is not empty, the next data stored in the FIFO is driven on the output bus (dout) and the valid flag (VALID) is asserted.
 2. The first-word fall-through (FWFT) feature provides the ability to look-ahead to the next word available from the FIFO without issuing a read operation.
 ## Summary
-  - The first-word fall-through read mode is faster one clock period than standard read mode.
+  - The first-word fall-through read mode is faster one clock period than standard read mode on the data out bus (dout).
