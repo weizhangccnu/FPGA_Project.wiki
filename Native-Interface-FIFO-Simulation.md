@@ -44,3 +44,4 @@ _**Figure 3**_ Simulation results
 ## Summary
   - The first-word fall-through read mode is faster one clock period than standard read mode on the data out bus (dout).
 
+![Boy](https://github.com/weizhangccnu/FPGA_Project/blob/master/Image/Boy.jpg)
