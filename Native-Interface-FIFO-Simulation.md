@@ -43,3 +43,4 @@ _**Figure 3**_ Simulation results
 2. The first-word fall-through (FWFT) feature provides the ability to look-ahead to the next word available from the FIFO without issuing a read operation.
 ## Summary
   - The first-word fall-through read mode is faster one clock period than standard read mode on the data out bus (dout).
+
